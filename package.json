@@ -13,7 +13,7 @@
   "author": "",
   "license": "GPL-3.0",
   "dependencies": {
-    "next": "^15.0.3",
+    "next": "^15.5.29",
     "nextra": "^3.2.3",
     "nextra-theme-docs": "^3.2.3",
     "react": "^18.3.1",
